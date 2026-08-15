@@ -78,9 +78,15 @@ Final-year Computer Science student working on privacy-preserving identity syste
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hamid0004&show_icons=true&theme=default&hide_border=false&count_private=true&cache_seconds=1800)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hamid0004&show_icons=true&theme=dark&hide_border=false&count_private=true&cache_seconds=1800)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamid0004&layout=compact&hide_border=false&langs_count=8&cache_seconds=1800)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamid0004&layout=compact&hide_border=false&theme=dark&langs_count=8&cache_seconds=1800)
+
+</div>
+
+<div align="center">
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Hamid0004&theme=dark&hide_border=false)
 
 </div>
 
@@ -88,13 +94,11 @@ Final-year Computer Science student working on privacy-preserving identity syste
 
 <div align="center">
 
-**GitHub Activity Overview**
+**GitHub Activity Metrics**
 
-| Metric | Badge |
-|:---:|:---:|
-| **Total Repositories** | ![Repos](https://img.shields.io/badge/Repositories-Active-0F2A47?style=flat-square) |
-| **Contributions** | ![Contributions](https://img.shields.io/badge/Open_Source-Active-2EA44F?style=flat-square) |
-| **Primary Language** | ![Rust](https://img.shields.io/badge/Rust-Primary-CE422B?style=flat-square&logo=rust&logoColor=white) |
+[![Public Repos](https://img.shields.io/badge/dynamic/json?label=Public%20Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FHamid0004&color=0F2A47&style=flat-square)](https://github.com/Hamid0004?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/Hamid0004?style=flat-square&color=0F2A47&label=Followers)](https://github.com/Hamid0004?tab=followers)
+[![Total Stars](https://img.shields.io/badge/dynamic/json?label=Total%20Stars&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FHamid0004%2Frepos&color=0F2A47&style=flat-square)](https://github.com/Hamid0004)
 
 </div>
 
