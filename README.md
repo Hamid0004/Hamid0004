@@ -1,283 +1,100 @@
+<!-- GitHub Profile README: Hamid Iqbal (Hamid0004) -->
+
+<div align="center">
+
 # Hamid Iqbal
 
-**ZK Cryptography Engineer · Rust Systems · Blockchain Security**
+**Zero-Knowledge Cryptography Engineer | Rust Systems | Blockchain Security**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Hamid0004-181717?style=flat-square&logo=github)](https://github.com/Hamid0004)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hamid%20Iqbal-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/hamid-iqbal-00223a233)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail)](mailto:hamidiqbal0004@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/hamid-iqbal-00223a233)
+[![GitHub](https://img.shields.io/badge/GitHub-Hamid0004-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Hamid0004)
+[![Email](https://img.shields.io/badge/Email-hamidiqbal0004%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hamidiqbal0004@gmail.com)
+[![IEEE](https://img.shields.io/badge/IEEE_Paper-Under_Review-00629B?style=flat-square&logoColor=white)](https://github.com/Hamid0004/zkp-identity)
+[![Open Source](https://img.shields.io/badge/Open_Source-Contributions-2EA44F?style=flat-square)](https://github.com/Hamid0004)
 
-> **Building privacy-preserving systems where cryptography meets real-world software engineering.**
-
-I am a Computer Science engineer focused on **Zero-Knowledge Proofs**, **Rust systems programming**, **cryptographic engineering**, and **blockchain security**.
-
-My work is primarily centered around turning cryptographic research into practical systems — with an emphasis on **security**, **performance**, **privacy**, and **verifiability**.
+</div>
 
 ---
 
-## 👤 whoami
+Final-year Computer Science student working on privacy-preserving identity systems, applied cryptography, and systems programming. I write production-ready Rust code ranging from ZK circuits to native Android integrations.
 
-```
-┌──────────────────────────────────────────────────────────┐
-│                                                          │
-│  Hamid Iqbal                                             │
-│                                                          │
-│  Focus      Zero-Knowledge Cryptography                  │
-│             Rust Systems                                  │
-│             Blockchain Security                           │
-│             Privacy-Preserving Identity                   │
-│                                                          │
-│  Building   ZKAuth                                       │
-│  Contributing  Flux · arkworks · RISC Zero               │
-│  Research   ZK-based Mobile Identity                     │
-│                                                          │
-└──────────────────────────────────────────────────────────┘
-```
+* **Current Project:** [**ZKAuth**](https://github.com/Hamid0004/zkp-identity): on-device zero-knowledge identity verification for Android using Plonky2, NFC passport reading (ICAO 9303), and native Rust via JNI.
+* **Benchmarks:** Generates proofs in **39 ms** and verifies in **8 ms** on mid-range Android devices.
+* **Research:** First author on an IEEE paper covering privacy-preserving mobile verification (under peer review).
+* **Open Source:** Contributing fixes and docs to **[flux-rs](https://github.com/flux-rs/flux)**, **[arkworks-rs](https://github.com/arkworks-rs)**, and **[risc0](https://github.com/risc0/risc0)**.
+* **Education:** BS Computer Science, Hazara University, Pakistan (CGPA 3.66/4.0, Class of 2026).
+* **Events:** World Bank Group Youth Summit delegate (2024, 2026).
+* **Get in touch:** `hamidiqbal0004@gmail.com` | [LinkedIn](https://linkedin.com/in/hamid-iqbal-00223a233)
 
 ---
 
-## 01 — Featured Work
+**Featured Project: ZKAuth**
 
-### ZKAuth
-**Zero-Knowledge Identity System for Android**
+> A practical, privacy-first mobile identity protocol built from scratch.
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Plonky2](https://img.shields.io/badge/Plonky2-ZK-111111?style=flat-square)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin)
+<div align="center">
 
-A privacy-preserving identity system designed to demonstrate how Zero-Knowledge Proofs can be deployed on real mobile hardware.
+[![ZKAuth](https://img.shields.io/badge/Project-ZKAuth-0F2A47?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hamid0004/zkp-identity)
+[![Proof Time](https://img.shields.io/badge/Proof_Gen-39ms-2EA44F?style=for-the-badge)]()
+[![Verify Time](https://img.shields.io/badge/Verify-8ms-2EA44F?style=for-the-badge)]()
+[![Status](https://img.shields.io/badge/Status-IEEE_Under_Review-00629B?style=for-the-badge)]()
 
-```
-                 ┌──────────────────┐
-                 │   Identity Data  │
-                 └────────┬─────────┘
-                          │
-                    NFC / Credentials
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │   Rust ZK Engine │
-                 │     Plonky2      │
-                 └────────┬─────────┘
-                          │
-                     JNI / NDK
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │ Android Client   │
-                 │ Kotlin / Compose │
-                 └────────┬─────────┘
-                          │
-                    ZK Proof
-                          │
-                          ▼
-                 ┌──────────────────┐
-                 │    Verifier      │
-                 └──────────────────┘
-```
+</div>
 
-**Engineering Highlights:**
-- ⚡ 39 ms proof generation
-- ⚡ 8 ms proof verification
-- 🔐 Rust-based ZK proof engine with Plonky2
-- 📱 NFC ePassport integration (ICAO 9303 / BAC)
-- 🔑 Poseidon hashing, Merkle trees, selective disclosure
-- 🛡️ Anti-replay protection & Android KeyStore binding
-- ⏱️ Constant-time operations & secret zeroization
-- 🏗️ STRIDE threat modelling & JNI/NDK integration
-- 🔄 GitHub Actions CI/CD with aarch64 cross-compilation
-
-**Repository:** [github.com/Hamid0004/zkp-identity](https://github.com/Hamid0004/zkp-identity)
+| Component | Technical Implementation |
+|:---|:---|
+| **Proof System** | Built in Rust with Plonky2 for sub-40 ms on-device execution. Uses Poseidon hashing, SHA-256, HKDF, and Argon2id. |
+| **Native Integration** | JNI bridge linking Rust to Kotlin and Jetpack Compose, using constant-time checks and `zeroize` for memory cleanup. |
+| **Data Flow** | Reads biometric passports via NFC (ICAO 9303 BAC), generates Poseidon commitments, and supports selective attribute disclosure via Merkle trees. |
+| **Security** | STRIDE threat model, replay-protected QR payloads signed with ECDSA, and Android KeyStore biometric authentication. |
+| **Applications** | Passwordless logins, bot detection (ZK CAPTCHA alternative), and offline peer-to-peer verification. |
+| **Optimization** | Automated CI/CD with ABI splitting and R8 shrinking to keep the build under 30 MB. |
 
 ---
 
-## 02 — Open Source Contributions
+**Open Source Work**
 
-I contribute to projects working on program verification, cryptography, and zero-knowledge systems.
-
-### Flux — Rust Refinement Types
-**Merged Contribution**
-
-Diagnosed and fixed a refinement-type checking issue involving pointer casts where verification metadata could be lost.
-
-- Root-cause analysis & implementation
-- Regression tests & full test-suite verification
-- Maintainer review & merge
-
-→ [PR #1704](https://github.com/flux-rs/flux/pull/1704)
-
-### arkworks-rs / spongefish
-**Merged Contribution**
-
-Authored security-focused documentation around:
-- Canonicalization attacks
-- Fiat-Shamir transcript integrity
-- Simulation extractability
-
-→ [PR #169](https://github.com/arkworks-rs/spongefish/pull/169)
-
-### RISC Zero
-**Contribution Under Review**
-
-Modernized deprecated `assert_cmd` usage across the test suite to align with the current Cargo API.
-
-→ [PR #3769](https://github.com/risc0/risc0/pull/3769)
+| Project | Contribution | Status |
+|:---|:---|:---:|
+| [**flux-rs / flux**](https://github.com/flux-rs/flux/pull/1704) | Fixed a type-checking bug where raw pointer casts (`*const T` to `*mut T`) dropped refinement metadata during `NonNull::new()` checks. Added regression tests. | ![Merged](https://img.shields.io/badge/PR-Merged-2EA44F?style=flat-square) |
+| [**arkworks-rs / spongefish**](https://github.com/arkworks-rs/spongefish/pull/169) | Documented security requirements for `check_eof`, detailing canonicalization edge cases, Fiat-Shamir integrity, and simulation extractability. | ![Merged](https://img.shields.io/badge/PR-Merged-2EA44F?style=flat-square) |
+| [**risc0 / risc0**](https://github.com/risc0/risc0/pull/3769) | Updated test helpers to the newer `assert_cmd::cargo::cargo_bin` interface to avoid build directory path mismatches. | ![Under Review](https://img.shields.io/badge/PR-Under_Review-FFA500?style=flat-square) |
 
 ---
 
-## 03 — Research
+**Skills & Stack**
 
-### ZKAuth: Privacy-Preserving Mobile Identity Verification Using Zero-Knowledge Proofs
-
-Research focused on the practical deployment of ZK identity verification on mobile devices.
-
-**Research Areas:**
-```
-Zero-Knowledge Proofs
-        │
-        ├── Mobile Proof Generation
-        ├── Offline Verification
-        ├── ePassport Integration
-        ├── Privacy-Preserving Identity
-        ├── Threat Modelling
-        ├── Performance Benchmarking
-        └── Cryptographic Security
-```
-
-**Status:** IEEE manuscript under revision for resubmission.
+| Area | Tools & Technologies |
+|:---|:---|
+| **Cryptography & ZK** | Plonky2, Plonky3, ZK-SNARKs, Poseidon, Merkle Trees, Fiat-Shamir, SP1 zkVM, RISC Zero |
+| **Languages** | Rust, C++, Kotlin, Python, JavaScript, Java |
+| **Mobile & Systems** | Android NDK, JNI, Jetpack Compose, Android KeyStore, NFC (ICAO 9303 BAC), aarch64 cross-compilation |
+| **System Security** | STRIDE Threat Modeling, Anti-Replay Design, Constant-Time Primitives, Memory Scrubbing (`zeroize`) |
+| **Tooling & Infra** | Linux, Git, Cargo Workspaces, GitHub Actions, Docker, PostgreSQL, SQLite, Railway |
 
 ---
 
-## 04 — Technical Stack
+**Activity & Stats**
 
-### Cryptography / ZK
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Plonky2](https://img.shields.io/badge/Plonky2-ZK-111111?style=flat-square)
-![Plonky3](https://img.shields.io/badge/Plonky3-ZK-111111?style=flat-square)
-![Zero-Knowledge](https://img.shields.io/badge/Zero--Knowledge-Cryptography-111111?style=flat-square)
+<div align="center">
 
-**Keywords:** ZK-SNARKs · Fiat-Shamir · Merkle Trees · ECDSA · HKDF · Argon2id · Poseidon
+<img src="https://github-readme-stats.vercel.app/api?username=Hamid0004&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Hamid's GitHub stats" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamid0004&layout=compact&hide_border=true&langs_count=8" alt="Top Languages" width="48%" />
 
-### Systems
-Rust · C++ · JNI · NDK · Cargo · aarch64 · Cross Compilation
+<br/>
 
-### Blockchain
-![EVM](https://img.shields.io/badge/EVM-Blockchain-627EEA?style=flat-square)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Hamid0004&hide_border=true" alt="GitHub Streak" width="70%" />
 
-EVM · EIP-7702 · EIP-2929 · revm · reth · SP1 · RISC Zero
-
-### Android
-Kotlin · Jetpack Compose · Android KeyStore · NFC · ICAO 9303
-
-### Security
-STRIDE · Anti-Replay · Certificate Pinning · Constant-Time Operations · Zeroize
-
-### Infrastructure
-GitHub Actions · Docker · Node.js · REST APIs · Railway
-
----
-
-## 05 — Engineering Philosophy
-
-```
-Cryptography
-     ↓
-Security Model
-     ↓
-Protocol Design
-     ↓
-Systems Implementation
-     ↓
-Benchmark
-     ↓
-Threat Model
-     ↓
-Verify
-```
-
-I care about the **entire lifecycle** of a cryptographic system — not only whether the mathematics works, but whether the implementation is **secure**, **measurable**, **maintainable**, and **deployable**.
-
----
-
-## 06 — Current Focus
-
-```
-┌────────────────────────────────────────────┐
-│                                            │
-│  ZK Protocol Engineering                   │
-│  Rust Cryptographic Systems                │
-│  zkVM / ZK Infrastructure                  │
-│  Privacy-Preserving Identity               │
-│  Blockchain Security                       │
-│  Formal / Program Verification             │
-│  Open Source Cryptography                  │
-│                                            │
-└────────────────────────────────────────────┘
-```
-
-Currently going deeper into the intersection of:
-
-**ZK × Rust × Cryptography × Systems × Blockchain**
-
----
-
-## 07 — Selected Metrics
-
-| Area | Result |
-|------|--------|
-| ZK Proof Generation | 39 ms |
-| ZK Verification | 8 ms |
-| Primary Systems Language | Rust |
-| Flagship System | ZKAuth |
-| Open Source Contributions | Flux · arkworks · RISC Zero |
-| Research | IEEE manuscript |
-| Academic Background | Computer Science |
-
----
-
-## 08 — Let's Build
-
-I'm interested in collaborating on technically demanding projects involving:
-
-- 🔐 Zero-Knowledge Proofs
-- 🛠️ zkVMs
-- 🦀 Rust cryptography
-- ⛓️ Blockchain infrastructure
-- 🔒 Privacy-preserving protocols
-- 🛡️ Security engineering
-- ✅ Program verification
-- 🔑 Decentralized identity
-
-**If you're building infrastructure where privacy, correctness, and security matter, I'd be interested in talking.**
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Hamid0004&show_icons=true&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamid0004&layout=compact&theme=dark)
-
----
-
-## 🔗 Connect
-
-**GitHub:** [Hamid0004](https://github.com/Hamid0004)
-
-**LinkedIn:** [Hamid Iqbal](https://linkedin.com/in/hamid-iqbal-00223a233)
-
-**Email:** [hamidiqbal0004@gmail.com](mailto:hamidiqbal0004@gmail.com)
+</div>
 
 ---
 
 <div align="center">
 
-> **privacy should be provable.**  
-> **security should be engineered.**  
-> **correctness should be verified.**
+Feel free to reach out if you want to collaborate on Rust systems, applied zero-knowledge proofs, or open-source tools.
 
-— Hamid Iqbal
+<br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/Hamid0004?style=social)](https://github.com/Hamid0004)
+[![Profile Views](https://komarev.com/ghpvc/?username=Hamid0004&color=0F2A47&style=flat-square&label=Profile+Views)](https://github.com/Hamid0004)
 
 </div>
