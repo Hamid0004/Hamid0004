@@ -78,9 +78,11 @@ Final-year Computer Science student working on privacy-preserving identity syste
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hamid0004&show_icons=true&theme=default&hide_border=false&count_private=true&cache_seconds=1800)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hamid0004&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=1800)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamid0004&layout=compact&hide_border=false&langs_count=8&cache_seconds=1800)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamid0004&layout=compact&theme=github_dark&hide_border=true&langs_count=8&cache_seconds=1800)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Hamid0004&theme=github-dark-blue&hide_border=true)
 
 </div>
 
@@ -92,9 +94,9 @@ Final-year Computer Science student working on privacy-preserving identity syste
 
 | Metric | Badge |
 |:---:|:---:|
-| **Total Repositories** | ![Repos](https://img.shields.io/badge/Repositories-Active-0F2A47?style=flat-square) |
-| **Contributions** | ![Contributions](https://img.shields.io/badge/Open_Source-Active-2EA44F?style=flat-square) |
-| **Primary Language** | ![Rust](https://img.shields.io/badge/Rust-Primary-CE422B?style=flat-square&logo=rust&logoColor=white) |
+| **Public Repositories** | ![Public Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FHamid0004&query=%24.public_repos&label=Repos&color=0F2A47&style=flat-square) |
+| **Followers** | ![Followers](https://img.shields.io/github/followers/Hamid0004?style=flat-square&color=2EA44F&label=Followers) |
+| **Total Stars** | ![GitHub User's stars](https://img.shields.io/github/stars/Hamid0004?style=flat-square&color=CE422B&label=Total+Stars) |
 
 </div>
 
