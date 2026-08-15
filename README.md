@@ -9,7 +9,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/hamid-iqbal-00223a233)
 [![GitHub](https://img.shields.io/badge/GitHub-Hamid0004-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Hamid0004)
 [![Email](https://img.shields.io/badge/Email-hamidiqbal0004%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hamidiqbal0004@gmail.com)
-[![IEEE](https://img.shields.io/badge/IEEE_Paper-Under_Review-00629B?style=flat-square&logoColor=white)](https://github.com/Hamid0004/zkp-identity)
 [![Open Source](https://img.shields.io/badge/Open_Source-Contributions-2EA44F?style=flat-square)](https://github.com/Hamid0004)
 
 </div>
