@@ -74,36 +74,6 @@ Final-year Computer Science student working on privacy-preserving identity syste
 
 ---
 
-**Activity & Stats**
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hamid0004&show_icons=true&theme=dark&hide_border=false&count_private=true&cache_seconds=1800)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamid0004&layout=compact&hide_border=false&theme=dark&langs_count=8&cache_seconds=1800)
-
-</div>
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Hamid0004&theme=dark&hide_border=false)
-
-</div>
-
----
-
-<div align="center">
-
-**GitHub Activity Metrics**
-
-[![Public Repos](https://img.shields.io/badge/dynamic/json?label=Public%20Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FHamid0004&color=0F2A47&style=flat-square)](https://github.com/Hamid0004?tab=repositories)
-[![Followers](https://img.shields.io/github/followers/Hamid0004?style=flat-square&color=0F2A47&label=Followers)](https://github.com/Hamid0004?tab=followers)
-[![Total Stars](https://img.shields.io/badge/dynamic/json?label=Total%20Stars&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FHamid0004%2Frepos&color=0F2A47&style=flat-square)](https://github.com/Hamid0004)
-
-</div>
-
----
-
 <div align="center">
 
 Feel free to reach out if you want to collaborate on Rust systems, applied zero-knowledge proofs, or open-source tools.
@@ -111,7 +81,8 @@ Feel free to reach out if you want to collaborate on Rust systems, applied zero-
 <br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Hamid0004&color=0F2A47&style=flat-square&label=Profile+Views)](https://github.com/Hamid0004)
-[![GitHub followers](https://img.shields.io/github/followers/Hamid0004?style=flat-square&color=0F2A47&label=Followers)](https://github.com/Hamid0004?tab=followers)
-[![GitHub User's stars](https://img.shields.io/github/stars/Hamid0004?style=flat-square&color=0F2A47&label=Total+Stars)](https://github.com/Hamid0004)
+[![Followers](https://img.shields.io/github/followers/Hamid0004?style=flat-square&color=0F2A47&label=Followers)](https://github.com/Hamid0004?tab=followers)
+[![Public Repos](https://img.shields.io/badge/dynamic/json?label=Public%20Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FHamid0004&color=0F2A47&style=flat-square)](https://github.com/Hamid0004?tab=repositories)
+[![Total Stars](https://img.shields.io/github/stars/Hamid0004?style=flat-square&color=0F2A47&label=Total+Stars)](https://github.com/Hamid0004)
 
 </div>
