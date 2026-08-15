@@ -96,5 +96,6 @@ Feel free to reach out if you want to collaborate on Rust systems, applied zero-
 <br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Hamid0004&color=0F2A47&style=flat-square&label=Profile+Views)](https://github.com/Hamid0004)
+[![GitHub followers](https://img.shields.io/github/followers/Hamid0004?style=flat-square&color=0F2A47&label=Followers)](https://github.com/Hamid0004?tab=followers)
 
 </div>
