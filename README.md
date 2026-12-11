@@ -15,12 +15,14 @@
 
 ---
 
-Final-year Computer Science student working on privacy-preserving identity systems, applied cryptography, and systems programming. I write production-ready Rust code ranging from ZK circuits to native Android integrations.
+Final-year Computer Science student at Hazara University, Pakistan. I build ZKAuth, an offline zero-knowledge identity prototype for Android in Rust with Plonky2. I also contribute fixes, tests, and docs to open source Rust projects.
+
+Available for small paid remote Rust tasks: bug fixes, tests, and docs. Fixed price trial first, delivery as a pull request in 3 to 7 days. Email: hamidiqbal0004@gmail.com
 
 * **Current Project:** [**ZKAuth**](https://github.com/Hamid0004/zkp-identity): on-device zero-knowledge identity verification for Android using Plonky2, NFC passport reading (ICAO 9303), and native Rust via JNI.
-* **Benchmarks:** Generates proofs in **39 ms** and verifies in **8 ms** on mid-range Android devices.
+- **Benchmarks:** Prototype measurement on a mid-range Android phone: about **39 ms** proving, about **8 ms** verification.
 * **Research:** First author on an IEEE paper covering privacy-preserving mobile verification (under peer review).
-* **Open Source:** Contributing fixes and docs to **[flux-rs](https://github.com/flux-rs/flux)**, **[arkworks-rs](https://github.com/arkworks-rs)**, and **[risc0](https://github.com/risc0/risc0)**.
+* **Open Source:** Merged contributions to **[flux-rs](https://github.com/flux-rs/flux)**, and **[arkworks-rs](https://github.com/arkworks-rs)**.
 * **Education:** BS Computer Science, Hazara University, Pakistan (CGPA 3.66/4.0, graduating Feb 2027)
 * **Events:** World Bank Group Youth Summit delegate (2024, 2026).
 * **Get in touch:** `hamidiqbal0004@gmail.com` | [LinkedIn](https://linkedin.com/in/hamid-iqbal-00223a233)
@@ -57,7 +59,6 @@ Final-year Computer Science student working on privacy-preserving identity syste
 |:---|:---|:---:|
 | [**flux-rs / flux**](https://github.com/flux-rs/flux/pull/1704) | Fixed a type-checking bug where raw pointer casts (`*const T` to `*mut T`) dropped refinement metadata during `NonNull::new()` checks. Added regression tests. | ![Merged](https://img.shields.io/badge/PR-Merged-2EA44F?style=flat-square) |
 | [**arkworks-rs / spongefish**](https://github.com/arkworks-rs/spongefish/pull/169) | Documented security requirements for `check_eof`, detailing canonicalization edge cases, Fiat-Shamir integrity, and simulation extractability. | ![Merged](https://img.shields.io/badge/PR-Merged-2EA44F?style=flat-square) |
-| [**risc0 / risc0**](https://github.com/risc0/risc0/pull/3769) | Updated test helpers to the newer `assert_cmd::cargo::cargo_bin` interface to avoid build directory path mismatches. | ![Under Review](https://img.shields.io/badge/PR-Under_Review-FFA500?style=flat-square) |
 
 ---
 
