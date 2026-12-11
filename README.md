@@ -4,7 +4,7 @@
 
 # Hamid Iqbal
 
-**Zero-Knowledge Cryptography Engineer | Rust Systems | Blockchain Security**
+**Rust Developer | Final Year CS Student | Zero-Knowledge Identity Project**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/hamid-iqbal-00223a233)
 [![GitHub](https://img.shields.io/badge/GitHub-Hamid0004-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Hamid0004)
@@ -21,7 +21,7 @@ Final-year Computer Science student working on privacy-preserving identity syste
 * **Benchmarks:** Generates proofs in **39 ms** and verifies in **8 ms** on mid-range Android devices.
 * **Research:** First author on an IEEE paper covering privacy-preserving mobile verification (under peer review).
 * **Open Source:** Contributing fixes and docs to **[flux-rs](https://github.com/flux-rs/flux)**, **[arkworks-rs](https://github.com/arkworks-rs)**, and **[risc0](https://github.com/risc0/risc0)**.
-* **Education:** BS Computer Science, Hazara University, Pakistan (CGPA 3.66/4.0, Class of 2026).
+* **Education:** BS Computer Science, Hazara University, Pakistan (CGPA 3.66/4.0, graduating Feb 2027)
 * **Events:** World Bank Group Youth Summit delegate (2024, 2026).
 * **Get in touch:** `hamidiqbal0004@gmail.com` | [LinkedIn](https://linkedin.com/in/hamid-iqbal-00223a233)
 
